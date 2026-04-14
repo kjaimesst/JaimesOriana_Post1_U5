@@ -44,6 +44,18 @@ Aplicación web desarrollada en Java utilizando Servlets, JSP y Apache Tomcat. P
 * Listar tareas
 * Eliminar tareas
 
+
+##  Capturas del sistema
+
+Pantalla principal
+
+![Pantalla principal](img/img-principal.png)
+
+Agregar tarea
+
+![Agregar tarea](img/img-nuevatarea.png)
+
+
 ## Autor
 
 Oriana Jaimes
